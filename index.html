@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3x3 Image Grid Generator</title>
+    <meta name="description" content="Create perfect 3x3 image grids. Free online tool to crop, arrange, and download high-quality square image grids. No signup required.">
+    <meta name="keywords" content="3x3 grid, image grid maker, photo collage, grid generator, 3x3 photo grid, 3x3 generator, 3x3 maker">
+    <meta name="author" content="3x3 Grid Generator">
+
+    <link rel="canonical" href="https://git.hanki.dev/3x3/">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>3x3 Image Generator</h1>
+        <p class="subtitle">Click on any square to upload and crop your image</p>
+
+        <div class="grid">
+            <div class="grid-cell" data-index="0"></div>
+            <div class="grid-cell" data-index="1"></div>
+            <div class="grid-cell" data-index="2"></div>
+            <div class="grid-cell" data-index="3"></div>
+            <div class="grid-cell" data-index="4"></div>
+            <div class="grid-cell" data-index="5"></div>
+            <div class="grid-cell" data-index="6"></div>
+            <div class="grid-cell" data-index="7"></div>
+            <div class="grid-cell" data-index="8"></div>
+        </div>
+
+        <div class="download-section">
+            <button id="downloadBtn" class="btn btn-download">Download 3x3</button>
+        </div>
+
+        <footer class="footer">
+            <a href="https://github.com/Steellow/3x3" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </footer>
+    </div>
+
+    <!-- Crop Modal -->
+    <div id="cropModal" class="modal">
+        <div class="modal-content">
+            <h2>Crop Your Image</h2>
+            <p class="crop-instructions">Drag to reposition • Use slider or buttons to zoom</p>
+            <div class="crop-container">
+                <canvas id="cropCanvas"></canvas>
+            </div>
+            <div class="zoom-controls">
+                <button id="zoomOut" class="btn btn-zoom">-</button>
+                <input type="range" id="zoomSlider" min="100" max="400" value="100" step="1">
+                <button id="zoomIn" class="btn btn-zoom">+</button>
+            </div>
+            <div class="fill-control">
+                <button id="fillBtn" class="btn btn-fill">Reset</button>
+            </div>
+            <div class="crop-controls">
+                <button id="cancelCrop" class="btn btn-secondary">Cancel</button>
+                <button id="applyCrop" class="btn btn-primary">Apply</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
